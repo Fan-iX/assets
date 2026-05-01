@@ -18,6 +18,8 @@ def MD5_hash_all(dirpath):
     filelist = []
     for dirpath, _, filenames in os.walk(dirpath):
         for filename in filenames:
+            if filename.startswith(".") or filename.upper() in ["LICENSE", "README"]:
+                continue
             path = os.path.join(dirpath, filename)
             filelist.append({"hash": MD5_hash(path), "path": path})
     return filelist

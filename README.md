@@ -19,6 +19,13 @@ assets for fan-ix.github.io
         </td>
     </tr>
     <tr>
+        <td><a href="https://fonts.google.com/noto/specimen/Noto+Sans+Mono">Noto Sans Mono</a></td>
+        <td>
+            <a href="https://cdn.jsdelivr.net/gh/notofonts/noto-fonts/unhinted/ttf/NotoSansMono/NotoSansMono-Regular.ttf">regular</a>
+            <a href="https://cdn.jsdelivr.net/gh/notofonts/noto-fonts/unhinted/ttf/NotoSansMono/NotoSansMono-Bold.ttf">bold</a>
+        </td>
+    </tr>
+    <tr>
         <td><a href="https://fonts.google.com/noto/specimen/Noto+Sans+SC">Noto Sans SC</a></td>
         <td>
             <a href="https://cdn.jsdelivr.net/npm/@electron-fonts/noto-sans-sc@1.2.0/fonts/NotoSansSC-Regular.ttf">regular</a>
